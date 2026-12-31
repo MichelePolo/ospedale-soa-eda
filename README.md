@@ -42,3 +42,7 @@ flowchart LR
 ## Stato
 
 Per ora c'è solo la struttura: il codice arriva con le puntate. Ogni puntata avrà il suo tag (`puntata-01`, `puntata-02`, ...), così puoi scaricare il codice esattamente a quel punto. Le scelte tecniche possono ancora cambiare.
+
+## Licenza
+
+[MIT](LICENSE).
