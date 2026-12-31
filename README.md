@@ -1,8 +1,8 @@
 # ospedale-soa-eda
 
-Software didattico del video corso su architetture SOA ed EDA: un piccolo ospedale inventato, che cresce puntata dopo puntata.
+Software didattico del libro tutorial su architetture SOA ed EDA: un piccolo ospedale inventato, che cresce capitolo dopo capitolo.
 
-_Teaching software for a video course on SOA and event-driven architectures. Documentation is in Italian for now._
+_Teaching software for a tutorial book on SOA and event-driven architectures. Documentation is in Italian for now._
 
 > [!WARNING]
 > Questo software serve solo a imparare. Non usarlo con pazienti veri: non è un dispositivo medico e non è pensato per la produzione. Tutti i pazienti, i medici e i referti sono finti.
@@ -37,11 +37,11 @@ flowchart LR
 | [`integrazioni/laboratorio-esterno`](integrazioni/laboratorio-esterno) | Adattatore verso un vecchio sistema SOAP simulato |
 | [`consumer`](consumer) | Programmi minimi che ascoltano gli eventi |
 | [`infra`](infra) | Database, SSO e Kafka da avviare sul proprio computer |
-| [`docs/puntate`](docs/puntate) | Materiale di ogni puntata |
+| [`docs/capitoli`](docs/capitoli) | Materiale di ogni capitolo |
 
 ## Stato
 
-Per ora c'è solo la struttura: il codice arriva con le puntate. Ogni puntata avrà il suo tag (`puntata-01`, `puntata-02`, ...), così puoi scaricare il codice esattamente a quel punto. Le scelte tecniche possono ancora cambiare.
+Per ora c'è solo la struttura: il codice arriva con i capitoli. Ogni capitolo avrà il suo tag (`capitolo-01`, `capitolo-02`, ...), così puoi scaricare il codice esattamente a quel punto. Le scelte tecniche possono ancora cambiare.
 
 ## Licenza
 

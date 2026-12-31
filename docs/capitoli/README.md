@@ -1,6 +1,6 @@
-# Puntate
+# Capitoli
 
-Una cartella per puntata, con:
+Una cartella per capitolo, con:
 
 - l’idea e l’analogia
 - il codice da guardare e il suo tag
